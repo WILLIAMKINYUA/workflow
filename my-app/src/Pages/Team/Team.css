@@ -1,0 +1,105 @@
+.teamPage{
+margin-left: 15rem;
+margin-top: 2rem;
+}
+
+*{margin: 0%;
+padding: 0;
+box-sizing: border-box;}
+.overviewPage{
+margin-left: 20rem;
+margin-top: 0.1rem;
+  font-family: Arial, sans-serif;
+ background: #f9fafb;
+   
+}
+
+/* ==== Header Section ==== */
+.mergehead2 {
+  display: flex;
+  flex-direction:column;
+  
+}
+.headerse2 .c2 {
+  font-size: 2rem;
+  font-weight: 520;
+    margin: 0;
+  color: #1f2937; /* gray-800 */
+}
+.c{}
+.headerse2{margin-top: 2rem;
+  
+   text-align: left;}
+.subtopic2 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #6b7280; /* gray-500 */
+  margin-top: 0.1rem;
+}
+
+/* ==== Top Bar (dropdown + button) ==== */
+.main2 {
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+  justify-content: flex-start;
+ gap: 15px;
+ margin-left: 40rem;
+}
+.dut{margin-bottom: 1rem;}
+
+/* ==== Dropdown ==== */
+.dropdown {background-color: #ffffff;
+    color: black;
+
+}
+.citam{
+    background-color: #ffffff;
+    color: black;
+    gap: 12px;
+    text-decoration: none;
+    list-style:none ;
+    border: 1px solid rgb(90, 90, 90);
+padding: 9px 17px;
+border-radius: 5px;
+}
+.citam:hover{cursor: pointer;
+    background-color: #c5c0c0;
+    color: black;
+    gap: 12px;
+    text-decoration: none;
+    list-style:none ;
+    border: 1px solid rgb(90, 90, 90);
+padding: 9px 17px;
+border-radius: 5px;
+}.fine2{
+    padding: 7px 34px;
+    border: 1px solid rgb(170, 170, 170);
+    width: 38%;
+}
+
+/* ==== Button ==== */
+.btnclouse2 .clouse2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background:rgb(139, 40, 163); /* blue-600 */
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btnclouse2 .clouse2:hover {
+  background: rgb(139, 40, 163); /* blue-800 */
+  transform: translateY(-2px);
+}
+
+/* ==== Animation ==== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

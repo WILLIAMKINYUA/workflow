@@ -1,0 +1,170 @@
+.templatesPage{
+margin-left: 15rem;
+margin-top: 3rem;
+}
+:root {
+  --purple: #9c27b0;
+  --light-purple: #e1bee7;
+  --gray-light: #f4f4f4;
+  --gray-dark: #444;
+  --tag-bg: #ddd;
+  --green: #43a047;
+  --yellow: #fbc02d;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  color: var(--gray-dark);
+  margin: 0;
+  padding: 20px;
+}
+
+.container {margin-left: 20rem;
+margin-top: 1rem;
+  max-width: 1200px;
+  margin-left: 0.3rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab-button {
+  background: var(--gray-light);
+  border: none;
+  padding: 8px 14px;
+  border-radius: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.tab-button.active {
+  background: var(--purple);
+  color: #fff;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-tag {
+  font-weight: 600;
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 14px;
+  color: #fff;
+  text-transform: lowercase;
+}
+
+.category-tag.e-commerce {
+  background-color: #ce93d8;
+}
+
+.category-tag.crm {
+  background-color: #ce93d8;
+}
+
+.category-tag.data {
+  background-color: #90caf9;
+}
+
+.category-tag.marketing {
+  background-color: #e1bee7;
+  color: #9c27b0;
+}
+
+.category-tag.productivity {
+  background-color: #ffe082;
+  color: #6d4c41;
+}
+
+.featured-tag {
+  background-color: #ffb300;
+  color: white;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.card-description {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+  min-height: 40px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background-color: var(--tag-bg);
+  border-radius: 14px;
+  padding: 5px 10px;
+  font-size: 0.75rem;
+  text-transform: lowercase;
+  font-weight: 600;
+  color: #666;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.author {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #666;
+}
+
+.use-template-btn {
+  background-color: var(--purple);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: background-color 0.3s;
+}
+
+.use-template-btn:hover {
+  background-color: #7b1fa2;
+}

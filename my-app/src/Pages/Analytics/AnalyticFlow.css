@@ -1,0 +1,102 @@
+.parttwo1{
+    display: flex;
+    flex-direction: row;
+
+}
+.idone1,.idtwo1,.idthree1,.idfour1{
+    position: relative;
+    text-align: left;  
+}
+
+.num1{
+     display: flex;
+  flex-direction: column;  /* stack icon + numone */
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}.iconhome1 {
+  color: rgb(184, 180, 180);
+  justify-content: center;
+  align-items: center;
+  padding: 4px 4px;
+  margin-bottom: 0.5rem;  /* create space before numone */
+}
+.numone1 {
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: left;  
+}
+.columns1{display: flex;
+flex-direction: column;}
+.iconns11{
+    background-color: rgb(164, 197, 235);
+    padding: 6px 11px;
+    margin-right: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.iconns21{
+    background-color: rgb(224, 177, 203);    padding: 6px 11px;
+    margin-right: 0.5rem;
+    padding: 6px 11px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.iconns31{
+    background-color: rgb(160, 171, 207);    padding: 6px 11px;
+    margin-right: 0.5rem;
+    padding: 6px 11px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.claim11{color: rgb(75, 165, 75);}
+.claim21{color: rgb(236, 85, 110);}
+.claim31{color: rgb(29, 100, 231);}
+.section1,.section11,.section21,.section31,.section41{
+    
+       border: 1px solid gainsboro;
+    border-radius: 7px;
+   margin-top: 1.5rem;
+   margin-left: 1.5rem;
+   margin-right: 1.5rem;
+   padding: 17px 57px;
+     display: flex;          /* add */
+    flex-direction: column; /* stack items */
+    align-items: flex-start; 
+}
+.iconhome1{
+    background-color: rgb(194, 193, 191);
+    color: black;
+    padding: auto;
+    border-radius: 4px;
+}
+.sup1{
+    color: rgb(15, 161, 15);
+    
+    display: flex;
+    flex-direction: row;
+     position: absolute;
+  top: 25%;
+  left: 60%;
+  right: 0;
+    
+}
+.com1{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+letter-spacing: 1px;
+margin-left: 2px;}
+.cam1{
+    margin-bottom: 4px;
+}
+.hone1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+    font-size: 22px;
+  margin-bottom: 0.5rem;
+}
+.htwo1{
+    font-size: 14px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+

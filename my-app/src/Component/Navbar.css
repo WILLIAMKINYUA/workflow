@@ -1,0 +1,86 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.navbar{position: fixed;
+    top: 1%;
+background-color: white;
+display: flex;
+flex-direction: row;
+margin-top: 0.6rem;
+margin-bottom: 0.1rem;
+border-bottom-style: groove;
+width: 100%;
+
+}
+.firstnav{
+    display: flex;
+    flex-direction: row;
+    margin-left: 2rem;
+    margin-top: 0.8rem;
+}
+.head{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 560;
+    font-size: 1.5rem;
+    color: rgb(84, 139, 240);
+    margin-left: 4.5rem;
+}
+.quick{
+    font-family: Arial, sans-serif;
+    font-weight: 100;
+    font-size: 0.9rem;
+    color: gray;
+    margin-top: 0.5rem;
+    margin-left: 0.5rem;
+
+}
+.secondnav{
+    display: flex;
+    flex-direction: row;
+}
+
+.search{
+    margin-left: 27rem;
+    border-style: groove;
+    border-radius: 4%;
+   padding:4px 34px;
+   
+   
+}
+.searchbtn{
+    border-style: none;
+   justify-items: left;
+   align-content: center;
+border:1px solid white
+}
+.sea{
+    margin-left: 0.1rem;
+    padding-left: 0.1rem;
+}
+.searchbtn:hover{
+    border-style: none;
+   
+}.searchbtn:-ms-input-placeholder{
+    border-style: groove;
+    
+   
+}
+.bells{
+    margin-top: 0.1rem;
+    margin-left: 5rem;
+    margin-bottom: 0.3rem;
+    border-radius: 180%;
+    border-style: none;
+    padding: 7px 5px;
+    background-color:rgba(220, 220, 220, 0.774);
+    justify-content: center;
+    align-items: center;
+}
+.btnuser{
+    border-radius: 180%;
+    background-color: rgba(220, 220, 220, 0.774);
+    padding: 23px 22px;
+    margin-left: 2rem;
+    border: none;
+}

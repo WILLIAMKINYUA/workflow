@@ -1,0 +1,184 @@
+.members-container {
+  margin: 0.1rem;
+  font-family: Arial, sans-serif;
+}
+.fir{display: flex;flex-direction: row;}
+.summary-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;align-items: center;
+  gap: 14px;
+  margin-bottom: 2rem;border: 1px  solid rgb(199, 199, 199);
+  margin-left: 3rem;
+  padding: 7px 27px;
+  border-radius: 5px;
+}
+
+.summary-card {
+  flex: 1;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.icona{margin-left: 9px;background-color: rgb(127, 214, 185);
+padding:12px 7px ; border-radius:5%;color: rgb(55, 55, 199);
+justify-content: center;align-items: center;}
+.iconb{margin-left: 9px;background-color: rgb(127, 214, 185);justify-content: center;align-items: center;
+padding:12px 6px ; border-radius:5%;color: rgb(35, 165, 46);}
+.iconc{margin-left: 9px;background-color: rgb(224, 235, 231);justify-content: center;align-items: center;
+padding:12px 6px ; border-radius:5%;color: rgb(153, 23, 153);}
+.icond{margin-left: 9px;background-color: rgb(255, 240, 154);justify-content: center;align-items: center;
+padding:12px 6px ; border-radius:5%;color: orange;}
+.summary-card .number {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+.kush{display: flex;flex-direction: row;}
+.joined,.cap{margin-left: 0.5rem;margin-right: 0.5rem;}
+.summary-card .label {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.summary-card .icon {
+  font-size: 1.5rem;
+}
+
+.icon.purple {
+  color: purple;
+}
+.icon.orange {
+  color: orange;
+}
+.jus{border-radius: 180%;background-color: #c4c4c4;padding: 17px 20px; position: relative;}
+.status-dot {position: absolute;
+  top:70%;
+left: 70%;
+right: 0;
+bottom: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+.status-dot.green {
+  background: green;
+}
+.status-dot.online {
+  background: green;
+}
+.status-dot.away {
+  background: orange;
+}
+.status-dot.get {
+  background: grey;
+}
+
+.members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.member-card {
+  background: #fff;
+  border-radius: 10px;
+  border:0.1rem solid gainsboro;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.profile-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.profile-info .name {
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.role-tag {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  margin-left: 0.5rem;
+  font-weight: 600;
+}
+.role-tag.purple {
+  background: #f2e6ff;
+  color: purple;
+}
+.role-tag.green {
+  background: #e6f9f0;
+  color: green;
+}
+.role-tag.blue {
+  background: #e6f0ff;
+  color: blue;
+}
+
+.email,
+.joined {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0.2rem 0;
+}
+
+.actions {position: relative;
+  text-align: right;
+}
+
+.workflows {
+  font-size: 0.9rem;
+  color: #333;
+  margin-right: 0.5rem;
+}
+.workflows-new{  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+  margin-right: 0.5rem;}
+  
+.menu-icon {
+  position: absolute;
+  top: 10%;left: 90%;right: 0;
+  bottom: 0;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 3.5rem;
+  right: 1rem;
+  background: #fff;align-items: flex-start;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 0.5rem 0;
+  z-index: 10;
+
+ 
+  align-items: flex-start;
+  gap: 10px;            /* spacing between items */
+  white-space: nowrap; 
+}
+.dropdown-menu p {
+  padding: 0.5rem 1rem;
+  margin: 0;
+  cursor: pointer;
+}
+.dropdown-menu p:hover {
+  background: #f5f5f5;
+}
+.kushs{
+  display:flex;
+  flex-direction: row;
+}

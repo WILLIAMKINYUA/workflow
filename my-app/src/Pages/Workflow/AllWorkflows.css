@@ -1,0 +1,182 @@
+.allworkflowspage{
+margin-left: 0;
+margin-top: 2rem;
+
+}
+
+.tittlefont{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 0.5rem;
+}
+.titleju{
+    font-size: 17px;
+    margin-right: 0.8rem;
+}
+
+.tubid{display: flex;
+    flex-direction: row;
+   background-color: rgb(136, 201, 171);
+    border-radius: 12px;
+    color: rgb(5, 128, 60); 
+    padding:  4px 6px;
+margin-right: 23rem;margin-bottom: 2rem;
+}
+
+.tubid:hover{display: flex;
+    flex-direction: row;
+    background-color: rgb(239, 241, 239);
+    border-radius: 12px;
+    color: rgb(1, 112, 1); 
+    padding:  4px 6px;
+margin-right: 23rem;margin-bottom: 2rem;
+}
+.pause{
+   display: flex;
+   flex-direction: row;
+  margin-right: 0%;
+  margin-left: 7rem;
+}
+.ck{display: flex;
+flex-direction: row;
+color: black;
+ padding: 4px 7px;
+    border: 1px solid rgb(216, 216, 216);
+    margin-right: 2rem;
+    padding-top: 0.5rem;
+    margin-top: 0.1rem;
+    border-radius: 7px;
+    font-size: 15px;}
+    .ck:hover{display: flex;
+flex-direction: row;
+color: black;
+ 
+ width: 2%;
+ height: 0.5rem;
+    border: 1px solid rgb(216, 216, 216);
+    margin-right: 2rem;
+    padding-top: 0.5rem;
+    margin-top: 0.1rem;background-color: rgb(194, 194, 194);
+    cursor: pointer;
+    border-radius: 7px;
+    font-size: 15px;}
+.pone{margin-left: 0.2rem;}
+.sect{font-size: 16;
+color: rgb(136, 136, 136);
+
+margin-bottom: 0.5rem;}
+.returnone{display: flex;flex-direction: row;margin-top: 0.5rem;}
+.runone,.runtwo,.runthree,.runfour{margin-right: 7rem;}
+.ru{font-size: 16px;margin-bottom: 0.1rem;margin-top: 0.5rem;
+color: rgb(136, 136, 136);}
+.run2{font-weight: 900;}
+.dropdown{
+    cursor: pointer;
+    margin-left: 8rem;
+    border-radius: 0.4rem;
+}
+.dropdown-btn{padding: 0.4rem 0.2rem;
+border: 1px solid rgb(221, 220, 221);
+    background-color:rgb(245, 244, 245);
+    border-radius: 0.1rem;
+    padding-left: 1.5rem;
+   
+}
+.dropdowns{
+    cursor: pointer;
+    margin-left: 8rem;
+    border-radius: 0.4rem;
+}
+.dropdown-btns:hover{padding: 0.4rem 0.2rem;
+border: 1px solid rgb(221, 220, 221);
+    background-color:rgb(245, 244, 245);
+    border-radius: 0.1rem;
+    padding-left: 1.5rem;
+    
+    
+}
+.overhead{
+    font-size: 1.5rem;
+    letter-spacing: 0.1rem;
+    margin-bottom: 0.1rem;
+}
+.dropcontents{
+    color: beige;
+    border-color: rgb(160, 159, 159);
+    background-color: azure;
+    border-radius: 19%;
+    padding: 0.4rem 0.7rem;
+    
+
+}
+.dropdown-items{color: black;}
+.dropcontents{
+    padding: 0.4rem 1rem;
+    margin: 0.4rem 1rem;
+}
+
+.fontstyle{
+    display: flex;
+    flex-direction: column;
+    border:1px solid rgb(160, 159, 159);
+    padding: 1rem 3rem;border-radius: 7px;
+    margin-bottom: 1rem;
+}
+.titlestyle{display: flex;
+flex-direction: row;}
+.iconbag{display: flex;
+flex-direction: row;
+margin-left: 1rem;
+
+background-color: rgb(136, 201, 171);
+color: green;
+border: 1px solid rgb(136, 201, 171);
+border-radius:12px;
+padding: 4px 4px;
+justify-items: center;
+align-self: center;}
+.iconbag:hover{ 
+    display: flex;
+flex-direction: row;
+margin-left: 1rem;
+
+border: 1px solid rgb(239, 241, 239); 
+background-color: rgb(239, 241, 239);
+border-radius: 12px;
+color: rgb(1, 112, 1); 
+padding:  4px 4px;}
+.icon{font-size: 12px;font-weight: 550;}
+.rightside{display: flex;flex-direction: row;margin-left: 24rem;border: none;}
+.pausing{display: flex;
+    flex-direction: row;
+    margin-top: 0.5rem;
+    padding: 7px 7px;
+    border: 1px solid rgb(216, 216, 216);
+    border-radius: 5px;
+
+}
+
+.doticon{
+    margin-left: 7rem;
+    margin-top: 0.5rem;
+}
+
+.para{font-size: 15px;
+color:  rgb(97, 94, 94);}
+.section44{
+    display: flex;
+    flex-direction: row;border: none;
+    margin-left: 0%;
+}
+.containerone,.containertwo,.containerthree,.containerfour{
+    display: flex;
+    flex-direction: column;
+    margin-right: 7rem;
+}
+.sectionhead{font-size: 15px;
+color: rgb(97, 94, 94);}
+.sectionsub{
+    color: black;
+    font-weight: 540;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}

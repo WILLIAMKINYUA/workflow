@@ -1,0 +1,134 @@
+.teamPage{
+margin-left: 20rem;
+margin-top: 2rem;
+}
+
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+ background: #f9fafb;
+   
+   margin-left: 20rem;
+margin-top: 2rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.dashboard-header h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.dashboard-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.filter {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.btn-primary {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #6d28d9;
+}
+
+/* Top Action Cards */
+.top-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.action-card {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.action-card h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.action-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.action-card.new span {
+  color: #10b981; /* green */
+}
+.action-card.breach span {
+  color: #ef4444; /* red */
+}
+.action-card.retry span {
+  color: #3b82f6; /* blue */
+}
+
+/* KPI Cards */
+.kpi-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.kpi-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-card h3 {
+  font-size: 24px;
+  margin: 0 0 5px;
+}
+
+.kpi-card p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.growth {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.growth.up {
+  color: #10b981; /* green */
+}
+
+.growth.down {
+  color: #ef4444; /* red */
+}

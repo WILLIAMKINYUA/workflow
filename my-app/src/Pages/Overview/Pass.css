@@ -1,0 +1,53 @@
+.workflow-table {
+  width: 100%;
+  padding: 20px;
+  background-color: #f4f7fa;
+}
+
+.workflow-table h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.workflow-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.workflow-table th,
+.workflow-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.workflow-table th {
+  background-color: #f0f1f3;
+}
+
+.workflow-table .status {
+  font-weight: bold;
+}
+
+.workflow-table .status.success {
+  color: green;
+}
+
+.workflow-table .status.failed {
+  color: red;
+}
+
+.workflow-table button {
+  padding: 6px 12px;
+  margin: 0 5px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+.workflow-table button:hover {
+  background-color: #0056b3;
+}

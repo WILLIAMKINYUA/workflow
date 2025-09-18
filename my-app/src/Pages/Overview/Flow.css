@@ -1,0 +1,181 @@
+.flowchart{
+    margin-bottom: 0.1rem;
+}
+.partone{
+    display: flex;
+    flex-direction: row;
+}
+.one{display: flex;
+flex-direction: row;
+
+text-decoration: none;
+list-style: none;
+font-weight: 800;
+font-style: italic;
+
+gap: 14px;
+cursor: pointer;
+margin-right: 7%;
+
+    border: 1px solid gainsboro;
+    border-radius: 7px;
+   margin-top: 1.5rem;
+   margin-left: 1.5rem;
+   margin-right: 0.5rem;
+   padding: 27px 47px;
+ 
+}
+.one:hover{transform:scale(1.0);box-shadow: rgba(131, 129, 129, 0.74) 0px 3px 2px;}
+.two{display: flex;
+flex-direction: row;
+display: flex;
+flex-direction: row;
+text-decoration: none;
+list-style: none;
+
+font-weight: 800;
+font-style: italic;
+gap: 14px;
+cursor: pointer;
+
+
+    border: 1px solid gainsboro;
+    border-radius: 7px;
+   margin-top: 1.5rem;
+   margin-left: 1.5rem;
+   margin-right: 0.5rem;
+   padding: 27px 47px;
+}
+.two:hover{transform:scale(1.0);box-shadow: rgba(131, 129, 129, 0.74) 0px 3px 2px;}
+.three{display: flex;
+flex-direction: row;
+display: flex;
+flex-direction: row;
+text-decoration: none;
+ list-style: none;
+ 
+ font-weight: 800;
+ font-style: italic;
+gap: 14px;
+ cursor: pointer;
+
+     border: 1px solid gainsboro;
+    border-radius: 7px;
+   margin-top: 1.5rem;
+   margin-left: 1.5rem;
+   margin-right: 0.5rem;
+   padding: 27px 47px;
+ }
+ .three:hover{transform:scale(1.0);box-shadow: rgba(131, 129, 129, 0.74) 0px 3px 2px;}
+.icon{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 14px;
+    font-weight: 250;
+    letter-spacing: 1px;
+
+}
+.picon{
+    margin-left: 0.5rem;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(109, 109, 109);
+    font-weight: 80;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+.parttwo{
+    display: flex;
+    flex-direction: row;
+
+}
+.idone,.idtwo,.idthree,.idfour{
+    position: relative;
+}
+
+.num{
+     display: flex;
+  flex-direction: column;  /* stack icon + numone */
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}.iconhome {
+ background-color: rgb(194, 193, 191);
+    color: black;
+    padding: auto;
+    border-radius: 4px;  /* create space before numone */
+}
+.numone {
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: left;  
+}
+.columns{display: flex;
+flex-direction: column;}
+.iconns1{
+    background-color: rgb(164, 197, 235);
+    padding: 6px 11px;
+    margin-right: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.iconns2{
+    background-color: rgb(224, 177, 203);    padding: 6px 11px;
+    margin-right: 0.5rem;
+    padding: 6px 11px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.iconns3{
+    background-color: rgb(160, 171, 207);    padding: 6px 11px;
+    margin-right: 0.5rem;
+    padding: 6px 11px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.claim1{color: rgb(75, 165, 75);}
+.claim2{color: rgb(236, 85, 110);}
+.claim3{color: rgb(29, 100, 231);}
+.section1,.section2,.section3,.section4{
+    border: 1px solid gainsboro;
+    border-radius: 7px;
+   margin-top: 1.5rem;
+   margin-left: 0.5rem;
+   margin-right: 0.5rem;
+   padding: 17px 57px;
+     display: flex;          /* add */
+    flex-direction: column; /* stack items */
+    align-items: flex-start; 
+}
+.iconhome{
+    background-color: rgb(194, 193, 191);
+    color: black;
+    padding: auto;
+}
+.sup{
+    color: rgb(15, 161, 15);
+    
+    display: flex;
+    flex-direction: row;
+     position: absolute;
+  top: 25%;
+  left: 60%;
+  right: 0;
+    
+}
+.com{font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+letter-spacing: 1px;
+margin-left: 2px;}
+.cam{
+    margin-bottom: 4px;
+}
+.hone{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800;
+    font-size: 22px;
+  margin-bottom: 0.5rem;
+}
+.htwo{
+    font-size: 14px;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+

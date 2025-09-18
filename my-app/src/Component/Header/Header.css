@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Playfair Display", serif;
+}
+
+.header {
+  position: relative;
+}
+
+.headnav {
+  position: fixed;
+  top: 6rem;
+  left: 2rem;
+  width: 200px;
+  height: calc(100vh - 6rem);
+  padding: 10px 0;
+  background-color: #fff;
+}
+
+.headnav::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 1.5px;
+  height: 100%;
+  background-color: #e2e8f0;
+}
+
+
+/* Search bar container */
+.find {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin: 0 12px 20px 12px;
+  background-color: #fafafa;
+}
+
+.findbtn {
+  border: none;
+  outline: none;
+  margin-left: 6px;
+  width: 100%;
+  font-size: 14px;
+  background-color: transparent;
+}
+
+.navHeader {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  padding: 10px 16px;
+  margin: 4px 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect */
+.navHeader:hover {
+  background-color: #f2ebff;
+  color: #7e22ce;
+  font-weight: 600;
+}
+
+/* Active link style (manually or with router active class later) */
+.navHeader.active {
+  background-color: #f2ebff;
+  color: #7e22ce;
+  font-weight: 600;
+}
+
+/* Icon spacing */
+.iconHome {
+  margin-right: 10px;
+  font-size: 16px;
+}

@@ -1,0 +1,135 @@
+*{margin: 0%;
+padding: 0;
+box-sizing: border-box;}
+.analyticsPage{
+margin-left: 15rem;
+margin-top: 2rem;
+  font-family: Arial, sans-serif;
+ background: #f9fafb;
+   
+}
+
+/* ==== Header Section ==== */
+.mergehead1 {
+  display: flex;
+  flex-direction:column;
+  
+}
+.headerse1 .c1 {
+  font-size: 2rem;
+  font-weight: 520;
+    margin: 0;
+  color: #1f2937; /* gray-800 */
+}
+.c{}
+.headerse1{margin-top: 2rem;
+  
+   text-align: left;}
+.subtopic1 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #6b7280; /* gray-500 */
+  margin-top: 0.1rem;
+}
+
+/* ==== Top Bar (dropdown + button) ==== */
+.main1 {
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+  justify-content: flex-start;
+ gap: 15px;
+ margin-left: 44rem;
+}
+
+/* ==== Dropdown ==== */
+.dropdown1 {
+  position: relative;
+  width: 180px;
+  user-select: none;
+  margin-top: 0.1rem;
+}
+
+.dropdown-btn1 {
+  background: #ffffff;
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 8px;
+   padding: 8px 12px;  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.dropdown-btn1:hover {
+  border-color: rgb(139, 40, 163); /* blue-600 */
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.15);
+}
+
+.dropdown-icon1 {
+  font-size: 14px;
+  margin-left: 8px;
+  transition: transform 0.25s ease;
+}
+
+/* rotate icon when open */
+.dropdown1.active .dropdown-icon1 {
+  transform: rotate(-180deg);
+}
+
+.contents1{
+  position: absolute;
+  top: 110%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-top: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  z-index: 100;
+  max-height: 200px;
+  overflow-y: auto;
+  animation: fadeIn 0.2s ease;
+}
+
+.dropdown-item1 {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition:  0.15s, color 0.15s;
+}
+
+.dropdown-item1:hover {
+  background: #f3f4f6;
+  color:rgb(139, 40, 163);
+}
+
+/* ==== Button ==== */
+.btnclouse1 .clouse1 {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background:rgb(246, 246, 247); /* blue-600 */
+  color: #131313;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border:1px solid rgb(204, 204, 204);
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.cut{
+  margin-bottom: 1rem;
+}
+.btnclouse1 .clouse1:hover {
+  background: rgb(194, 194, 194); /* blue-800 */
+  transform: translateY(-2px);
+}
+
+/* ==== Animation ==== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

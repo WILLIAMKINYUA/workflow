@@ -1,0 +1,63 @@
+.settingPage {
+  margin-left: 15rem;
+  margin-top: 3rem;
+}
+
+.settings-wrapper {
+  padding: 2px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9fafb;
+}
+
+.settings-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.settings-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.tab-menu {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #f3f4f6; /* light white-grey */
+  padding: 4px;
+  border-radius: 6px 6px 0 0; /* rounded top look */
+}
+
+.tab-button {
+  background: transparent;
+  border: none;
+  padding: 8px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #6b7280;
+  border-bottom: 2px solid transparent;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+  color: #111827;
+  background-color: #e5e7eb; /* grey on hover */
+}
+
+.tab-button.active {
+  font-weight: 600;
+  color: #111827;
+  background-color: #ffffff; /* active tab is white */
+  border-bottom: 2px solid white;
+}
+
+.tab-content {
+  background: white;
+  padding: 24px;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 1px 3px rgba(219, 219, 219, 0.05);
+}

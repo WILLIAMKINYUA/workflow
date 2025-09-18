@@ -1,0 +1,84 @@
+.workflowPage{
+margin-left: 15rem;
+margin-top: 3rem;
+}
+.c{ font-size: 28px;
+    letter-spacing: 2px;
+ margin-top: 1rem;
+
+}
+.subtopic{
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-top: 0.1rem;
+}
+.disper{
+    display: flex;
+    flex-direction: column;
+}
+.h1{
+    display: flex;
+    flex-direction: row;
+}
+.main{display: flex;
+flex-direction: row;
+margin-left: 20rem;}
+.workbtn{
+color: black;
+padding: 6px 15px;
+    border: 1px solid rgb(216, 216, 216);
+    margin-left: 3px;
+    margin-top: 1rem;
+    border-radius: 7px;
+    font-size: 16px;
+    background-color: white;
+}
+.workbtn :hover{ cursor: pointer;
+
+}
+.close{
+      list-style: none;
+    text-decoration: none;
+    background-color:  rgb(139, 40, 163);
+    color: white;
+    padding: 14px 20px;
+    width: 4%;
+    margin-left: 2.5rem;
+    margin-top: 27px;
+    border-radius: 7px;
+    font-size: 15px;
+}
+.filterCap{
+    margin-top:0.1rem;
+}
+.hes{
+    display: flex;
+    flex-direction: row;
+}
+.jump{
+    display: flex;
+    flex-direction: row;
+    margin-bottom:1.3rem
+}
+.circle{display: flex;
+flex-direction: row;
+margin-top: 1.7rem;
+margin-left: 0.1rem;}
+.cgreen{color: green;margin-right: 0.5rem;}.cyellow{color:orange;margin-right: 0.5rem;}.cred{color: red;margin-right: 0.5rem;}
+.ic1{margin-right: 1.5rem;}.ic2{margin-right: 1.5rem;}
+.fine{
+     margin-left: 1rem;
+    border-style: groove;
+    border-radius: 7px;
+   padding:3px 47px;
+   margin-right: 12px;
+   margin-top: 1.5rem;
+}
+
+.finebtn{
+        border-style: none;
+   justify-items: left;
+   align-content: center;
+   border: 1px solid white;
+
+}
